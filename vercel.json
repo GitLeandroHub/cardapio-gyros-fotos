@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/PDV-cardapio-impressao_cozinhaKDS.html"
+    }
+  ]
+}
